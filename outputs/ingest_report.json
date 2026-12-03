@@ -1,0 +1,12 @@
+{
+  "raw_rows_fetched": 3655,
+  "unique_tickets": 3582,
+  "duplicates_removed": 73,
+  "api_calls": 77,
+  "pages_with_data": 74,
+  "rate_limited_429": 1,
+  "timeouts": 1,
+  "simulated_wait_seconds": 2,
+  "auth_failure_status": 401,
+  "auth_failure_retried": false
+}
