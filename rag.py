@@ -68,7 +68,7 @@ def main():
     eval_rows = []
     for strategy in ["article", "window"]:
         store = stores[strategy]
-        for k in [1, 2, 3, 4, 5]:
+        for k in [1, 3]:
             for threshold in [0.15, 0.20, 0.25, 0.30, 0.35, 0.40]:
                 correct_answers = 0
                 wrong_answers = 0
